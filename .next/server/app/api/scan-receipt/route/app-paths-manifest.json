@@ -1,0 +1,3 @@
+{
+  "/api/scan-receipt/route": "app/api/scan-receipt/route.js"
+}

@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/scan-receipt/route": "app/api/scan-receipt/route.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/auth/signup/page": "app/auth/signup/page.js",
+  "/board/page": "app/board/page.js",
+  "/budgets/page": "app/budgets/page.js",
+  "/inbox/page": "app/inbox/page.js",
+  "/page": "app/page.js",
+  "/settings/page": "app/settings/page.js"
+}
