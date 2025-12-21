@@ -24,7 +24,7 @@ export function categorizeTransaction(transaction: Transaction): "overdue" | "th
   const dueMonth = dueDate.getMonth()
   const dueYear = dueDate.getFullYear()
 
-  if (dueDate < now && transaction.status !== "completed") {
+  if (dueDate < now) {
     return "overdue"
   }
 

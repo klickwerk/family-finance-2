@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/scan-receipt/route": "/api/scan-receipt",
+  "/auth/login/page": "/auth/login",
+  "/auth/signup/page": "/auth/signup",
+  "/board/page": "/board",
+  "/budgets/page": "/budgets",
+  "/inbox/page": "/inbox",
+  "/page": "/",
+  "/settings/page": "/settings"
+}
